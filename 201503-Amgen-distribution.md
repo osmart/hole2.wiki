@@ -13,7 +13,9 @@ _Saturday 21st March 2015_
   * *Higher sharing limits: More people can download your shared links with 10x the sharing bandwidth.*
   * *1Tb space*
 * first try out normal dropbox - the sharing looks OK but clients would have to sign up to drop box?
+
 ----------------
+
 * Create a new dropbox account first name "SmartSci" 2nd name "UK" username "osmart@smartsci.uk"
   other details in securesafe
 * upgrade to dropbox pro for £7.99 first month.
@@ -28,4 +30,9 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
  cd
  ./dropbox.py start
 ``` 
+
+* amgen folder is `amgen` with directory HOLE
+* sharing url https://www.dropbox.com/sh/9ov8jl6bnlj6t06/AAC0RlFW4s7JAqkaDM5J1b2ka?dl=0
+* set sharing password figa79by
+
  
