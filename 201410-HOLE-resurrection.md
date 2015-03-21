@@ -1,3 +1,5 @@
+_originally written in zim - transferred here 21st March 2015_
+
 # HOLE
 Created Thursday 02 October 2014
 
@@ -67,7 +69,7 @@ osmart@fuji01vm:~/backup/hole/fromcvs/hole2$ scp hypatia:~/bin/cvs2cl.pl .
 cvs2cl.pl                                                                                         100%   90KB  89.7KB/s   00:01    
 osmart@fuji01vm:~/backup/hole/fromcvs/hole2$ ./cvs2cl.pl 
 
-* produces: [+CVSChangeLog](./HOLE/CVSChangeLog.markdown)  
+* produces: [CVSChangeLog](201410 HOLE resurrection CVSChangeLog)  
 * conclusion not worth any effort preserving.
 * Q: what it the most recent source file change:
         * CVS:
