@@ -12,3 +12,4 @@ _Saturday 21st March 2015_
   * *Manage permissions for shared folders: Choose whether collaborators can edit files in shared folders or just view them.*
   * *Higher sharing limits: More people can download your shared links with 10x the sharing bandwidth.*
   * *1Tb space*
+* first try out normal dropbox - the sharing looks OK but clients would have to sign up to drop box
