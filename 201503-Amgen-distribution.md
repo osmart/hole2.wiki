@@ -37,5 +37,5 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 * want a better url.
 * can we redirect on www.smartsci.uk.
 * In wordpress try  "Installing Plugin: Quick Page/Post Redirect Plugin 5.0.6"
-* then http://www.smartsci.uk/amgen redirects to the long url
+* then http://www.smartsci.uk/amgen redirects to the long url, and is password protected.
  
