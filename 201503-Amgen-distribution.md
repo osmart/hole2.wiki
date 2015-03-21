@@ -17,3 +17,15 @@ _Saturday 21st March 2015_
 * Create a new dropbox account first name "SmartSci" 2nd name "UK" username "osmart@smartsci.uk"
   other details in securesafe
 * upgrade to dropbox pro for £7.99 first month.
+* take tour follow https://www.dropbox.com/install?os=lnx
+```
+cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
+~/.dropbox-dist/dropboxd
+```
+* Sign in and then [=~/Dropbox] is your the dropbox folder
+* Download their `dropbox.py` and then can run by
+```
+ cd
+ ./dropbox.py start
+``` 
+ 
