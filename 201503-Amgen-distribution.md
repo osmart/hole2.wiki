@@ -12,4 +12,8 @@ _Saturday 21st March 2015_
   * *Manage permissions for shared folders: Choose whether collaborators can edit files in shared folders or just view them.*
   * *Higher sharing limits: More people can download your shared links with 10x the sharing bandwidth.*
   * *1Tb space*
-* first try out normal dropbox - the sharing looks OK but clients would have to sign up to drop box
+* first try out normal dropbox - the sharing looks OK but clients would have to sign up to drop box?
+----------------
+* Create a new dropbox account first name "SmartSci" 2nd name "UK" username "osmart@smartsci.uk"
+  other details in securesafe
+* upgrade to dropbox pro for £7.99 first month.
