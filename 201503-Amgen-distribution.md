@@ -6,3 +6,9 @@ _Saturday 21st March 2015_
 
 ## dropbox pro
 * Looking around think dropbox pro may be able to do what is needed.
+* https://www.dropbox.com/upgrade pro is £7.99 per month or £79 per year.
+* offers 
+  * *Set passwords for shared links Add an additional layer of security to your shared links. Only people with the password can access them.*
+  * *Manage permissions for shared folders: Choose whether collaborators can edit files in shared folders or just view them.*
+  * *Higher sharing limits: More people can download your shared links with 10x the sharing bandwidth.*
+  * *1Tb space*
