@@ -31,8 +31,8 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
  ./dropbox.py start
 ``` 
 
-* amgen folder is `amgen` with directory HOLE
-* sharing url https://www.dropbox.com/sh/9ov8jl6bnlj6t06/AAC0RlFW4s7JAqkaDM5J1b2ka?dl=0
+* Amgen folder is `SmartSci-Page-for-Amgen` with directory HOLE
+* sharing url https://www.dropbox.com/sh/eujt7hugcgybgjn/AAB_AZWE4XNroITKMn4p3ZMba?dl=0
 * set sharing password record on securesafe.
 * want a better url.
 
