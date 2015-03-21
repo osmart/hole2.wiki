@@ -35,5 +35,6 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 * sharing url https://www.dropbox.com/sh/eujt7hugcgybgjn/AAB_AZWE4XNroITKMn4p3ZMba?dl=0
 * set sharing password record on securesafe.
 * want a better url.
-
+* can we redirect on www.smartsci.uk.
+* In wordpress try  "Installing Plugin: Quick Page/Post Redirect Plugin 5.0.6"
  
