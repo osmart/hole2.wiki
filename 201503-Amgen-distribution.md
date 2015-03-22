@@ -24,7 +24,7 @@ _Saturday 21st March 2015_
 cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 ~/.dropbox-dist/dropboxd
 ```
-* Sign in and then [=~/Dropbox] is your the dropbox folder
+* Sign in and then `~/Dropbox` is your the dropbox folder
 * Download their `dropbox.py` and then can run by
 ```
  cd
