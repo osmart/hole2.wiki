@@ -1,9 +1,9 @@
 # hole2 wiki
 
-* October 2014 work
-  * written up in Zim on page `SmartSci` subpage `HOLE`. Try _File, Export_ as markdown: [[201410 HOLE resurrection |201410 HOLE resurrection]]
+### 2014 October
+*  [[201410 HOLE resurrection |201410 HOLE resurrection]] This was originally written up in `zim` on page `SmartSci` subpage `HOLE`. Exported as markdown using _File, Export_
 
-### 2015
+### 2015 March
 * Amgen purchase [[201503 Amgen distribution|201503 Amgen distribution]] dropbox setup...
 * Build [[201503 Build v004|201503 Build v004]] including an Amgen version
 
