@@ -1,0 +1,32 @@
+# The actual builds
+* GPhL hole dir smartsci/hole
+* Use 3 hosts at GPhL:
+
+OS | OS details| hostname
+---|---------|---
+ Linux 64 |CentOS release 5.11 (Final) x86_64| buildhost7
+ Linux 32 |CentOS release 5.11 (Final) i686|  buildhost4
+ OSX | buildhost2
+```
+cat /etc/redhat-release
+CentOS release 5.11 (Final)
+uname -ms
+Linux x86_64
+```
+* to build
+```
+bash
+cd smartsci/hole2
+source  source.nfp 
+cd src
+make clean
+make 
+cd ..
+./tarball.sh
+source  source.amgen
+cd src
+make clean
+make 
+cd ..
+./tarball.sh
+```
