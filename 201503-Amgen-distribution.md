@@ -42,5 +42,5 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 * ~~instead use tinyurl:
   http://tinyurl.com/smartsci-amgen~~
 * Problem is that dropbox does not monitor downloads. So instead use google analytics:
- http://goo.gl/QygvLr
+ http://goo.gl/QygvLr monitor http://goo.gl/#analytics/goo.gl/QygvLr/all_time
  
