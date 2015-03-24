@@ -30,3 +30,4 @@ make
 cd ..
 ./tarball.sh
 ```
+* on fuji01vm collect the GPhL tarballs in `~/backup/hole/releases`
