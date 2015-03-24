@@ -31,3 +31,12 @@ cd ..
 ./tarball.sh
 ```
 * on fuji01vm collect the GPhL tarballs in `~/backup/hole/releases`
+```
+cd 
+scp hypatia:/home/osmart/smartsci/hole2/hole2-Amgen-2.2.004-Linux-i686.tar.gz .
+scp hypatia:/home/osmart/smartsci/hole2/hole2-Amgen-2.2.004-Linux-x86_64.tar.gz .
+scp hypatia:/home/osmart/smartsci/hole2/hole2-NotForProfit-2.2.004-Linux-i686.tar.gz .
+scp hypatia:/home/osmart/smartsci/hole2/hole2-NotForProfit-2.2.004-Linux-x86_64.tar.gz .
+scp hypatia:/home/osmart/smartsci/hole2/hole2-NotForProfit-2.2.004-Darwin-i386.tar.gz .
+```
+
