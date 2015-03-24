@@ -58,3 +58,4 @@ cp -a hole2-Amgen-2.2.004* ~/Dropbox/SmartSci-Page-for-Amgen/HOLE/2.2.004
 version     | short code          | Analytic
 ------------|---------------------|-----------------------------------------------
 linux 64 bit| http://goo.gl/lGS8mC|http://goo.gl/#analytics/goo.gl/lGS8mC/all_time
+linux 32 bit|http://goo.gl/gTMx3d| http://goo.gl/#analytics/goo.gl/gTMx3d/all_time
