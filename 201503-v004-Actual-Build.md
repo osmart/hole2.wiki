@@ -59,3 +59,4 @@ version     | short code          | Analytic
 ------------|---------------------|-----------------------------------------------
 linux 64 bit| http://goo.gl/lGS8mC|http://goo.gl/#analytics/goo.gl/lGS8mC/all_time
 linux 32 bit|http://goo.gl/gTMx3d| http://goo.gl/#analytics/goo.gl/gTMx3d/all_time
+OSX         |http://goo.gl/B1cfsb|http://goo.gl/#analytics/goo.gl/B1cfsb/all_time
