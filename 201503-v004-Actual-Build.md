@@ -44,3 +44,4 @@ scp hypatia:/home/osmart/smartsci/hole2/hole2-NotForProfit-2.2.004-Darwin-i386.t
  cp -a  hole2-NotForProfit* ~/Dropbox/hole2-NotForProfit/2.2.004
 * DropBox directory is https://www.dropbox.com/sh/rl5n4h7easbebi7/AADt6RV01cdQ81cVO21nvCkUa?dl=0
 * use tinyurl to shorten to http://tinyurl.com/smartsci-hole
+* linux64 is http://tinyurl.com/smartsci-hole/2.2.004/hole2-NotForProfit-2.2.004-Linux-x86_64.tar.gz
