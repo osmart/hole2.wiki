@@ -50,9 +50,10 @@ mkdir ~/Dropbox/SmartSci-Page-for-Amgen/HOLE/2.2.004
 cp -a hole2-Amgen-2.2.004* ~/Dropbox/SmartSci-Page-for-Amgen/HOLE/2.2.004
 ```
 
-
-
 * DropBox directory is https://www.dropbox.com/sh/rl5n4h7easbebi7/AADt6RV01cdQ81cVO21nvCkUa?dl=0
 * use tinyurl to shorten to http://tinyurl.com/smartsci-hole not that much use
 * 64bit https://www.dropbox.com/s/jukpwlohhi20r17/hole2-NotForProfit-2.2.004-Linux-x86_64.tar.gz?dl=0
-
+* Instead use google analytics
+version     | short code          | Analytic
+------------|---------------------|---------
+linux 64 bit| http://goo.gl/lGS8mC|http://goo.gl/#analytics/goo.gl/lGS8mC/all_time
