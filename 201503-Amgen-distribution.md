@@ -39,6 +39,8 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 * In wordpress try  "Installing Plugin: Quick Page/Post Redirect Plugin 5.0.6"
 * then http://www.smartsci.uk/amgen redirects to the long url, and is password protected.
 * but still shows in search results - get rid of it.
-* instead use tinyurl:
-  http://tinyurl.com/smartsci-amgen
+* ~~instead use tinyurl:
+  http://tinyurl.com/smartsci-amgen~~
+* Problem is that dropbox does not monitor downloads. So instead use google analytics:
+ http://goo.gl/QygvLr
  
