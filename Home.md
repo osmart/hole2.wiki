@@ -9,3 +9,6 @@
 * Actual [[201503 v004 Actual Build |201503 v004 Actual Build]]
 * Switch from s3 to dropbox [[201503 Switch to DropBox|201503 Switch to DropBox]]
 
+### 2016 August
+* Make hole2 open source under apache2
+
