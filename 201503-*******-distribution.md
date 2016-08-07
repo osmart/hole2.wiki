@@ -31,13 +31,13 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
  ./dropbox.py start
 ``` 
 
-* Amgen folder is `SmartSci-Page-for-Amgen` with directory HOLE
+* ***** folder is `SmartSci-Page-for-*****` with directory HOLE
 * sharing url https://www.dropbox.com/sh/eujt7hugcgybgjn/AAB_AZWE4XNroITKMn4p3ZMba?dl=0
 * set sharing password record on securesafe.
 * want a better url.
 * can we redirect on www.smartsci.uk.
 * In wordpress try  "Installing Plugin: Quick Page/Post Redirect Plugin 5.0.6"
-* then http://www.smartsci.uk/amgen redirects to the long url, and is password protected.
+* then http://www.smartsci.uk/***** redirects to the long url, and is password protected.
 * but still shows in search results - get rid of it.
 * ~~instead use tinyurl:
   
