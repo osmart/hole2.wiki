@@ -11,9 +11,9 @@
 
 ### 2016 August
 * **Move HOLE from SmartSci web site to github:**
-** To do this use the github website hosting https://pages.github.com/
-** create repository https://github.com/osmart/osmart.github.io to serve web page: http://osmart.github.io
-** buy domain holeprogram.org and follow guide to create CNAME and change the A record so that http://www.holeprogram.org and http://holeprogram.org are served correctly.
-** Prepare hosting web page using asciidoc. See https://github.com/osmart/osmart.github.io
+  * To do this use the github website hosting https://pages.github.com/
+  * create repository https://github.com/osmart/osmart.github.io to serve web page: http://osmart.github.io
+  * buy domain holeprogram.org and follow guide to create CNAME and change the A record so that http://www.holeprogram.org and http://holeprogram.org are served correctly.
+  * Prepare hosting web page using asciidoc. See https://github.com/osmart/osmart.github.io
 * Make hole2 open source under apache2
 
