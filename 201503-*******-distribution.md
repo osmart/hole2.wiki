@@ -1,6 +1,6 @@
 _Saturday 21st March 2015_
-* Have a purchase order $500 from Amgen for HOLE 
-* Need a way to distribute an Amgen specific build.
+* Have a purchase order *** from ***** for HOLE 
+* Need a way to distribute an ***** specific build.
 * Want a password protected web download 
 * Good idea to be able have a secure way for customers to upload stuff and to be able to report results to them.
 
@@ -40,7 +40,4 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 * then http://www.smartsci.uk/amgen redirects to the long url, and is password protected.
 * but still shows in search results - get rid of it.
 * ~~instead use tinyurl:
-  http://tinyurl.com/smartsci-amgen~~
-* Problem is that dropbox does not monitor downloads. So instead use google analytics:
- http://goo.gl/QygvLr monitor http://goo.gl/#analytics/goo.gl/QygvLr/all_time
- 
+  
