@@ -32,7 +32,7 @@ cd ~ && wget -O - "https://www.dropbox.com/download?plat=lnx.x86_64" | tar xzf -
 ``` 
 
 * ***** folder is `SmartSci-Page-for-*****` with directory HOLE
-* sharing url https://www.dropbox.com/sh/eujt7hugcgybgjn/AAB_AZWE4XNroITKMn4p3ZMba?dl=0
+* sharing url ******
 * set sharing password record on securesafe.
 * want a better url.
 * can we redirect on www.smartsci.uk.
