@@ -15,5 +15,5 @@
   * create repository https://github.com/osmart/osmart.github.io to serve web page: http://osmart.github.io
   * buy domain holeprogram.org and follow guide to create CNAME and change the A record so that http://www.holeprogram.org and http://holeprogram.org are served correctly.
   * Prepare hosting web page using asciidoc. See https://github.com/osmart/osmart.github.io
-* Make hole2 open source under apache2
+* Make hole2 open source under apache2, release as 2.2.005 https://github.com/osmart/hole2/tree/v2.2.005
 
