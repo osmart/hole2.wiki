@@ -19,5 +19,5 @@
 * Make hole2 repository public
 
 ### 2023 April
-* conda-forge package (feedstock https://github.com/conda-forge/hole2-feedstock )
+* conda-forge package https://anaconda.org/conda-forge/hole2 (feedstock https://github.com/conda-forge/hole2-feedstock )
 
