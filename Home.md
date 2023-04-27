@@ -18,3 +18,6 @@
 * Make hole2 open source under apache2, release as 2.2.005 https://github.com/osmart/hole2/tree/v2.2.005
 * Make hole2 repository public
 
+### 2023 April
+* conda-forge package (feedstock https://github.com/conda-forge/hole2-feedstock )
+
